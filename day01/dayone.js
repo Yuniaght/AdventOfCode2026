@@ -1,6 +1,6 @@
 import fs from 'node:fs';
 
-const input = fs.readFileSync('./dayone/input.txt', 'utf8').trim();
+const input = fs.readFileSync('./day01/input.txt', 'utf8').trim();
 const lines = input.split('\n');
 
 const count = {}

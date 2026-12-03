@@ -1,7 +1,6 @@
-import { log } from 'node:console';
 import fs from 'node:fs';
 
-const program = fs.readFileSync('./daytwo/input.txt', 'utf8').trim();
+const program = fs.readFileSync('./day02/input.txt', 'utf8').trim();
 const waypoints = ['r', 'o', 'y', 'g', 'b', 'v']
 let optimizedProgram = '';
 
